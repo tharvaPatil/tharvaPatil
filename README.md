@@ -51,15 +51,7 @@
 
 **Core CS:** DSA · OOP · DBMS · Operating Systems · Computer Networks
 
-## 🌾 What I'm Growing
 
-| Project | Description | Stack |
-|---|---|---|
-| [Project name](link) | One line on what it does | Java, MySQL |
-| [Project name](link) | One line on what it does | Flutter, Firebase |
-| [Portfolio](link) | My personal site, Clash Royale themed | HTML, CSS, JS |
-
-> Pin your best 4–6 repos on your profile too, so they show up right under this README.
 
 ## 🍃 Currently
 
