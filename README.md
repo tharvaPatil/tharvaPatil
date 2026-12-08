@@ -14,7 +14,7 @@
 
 ## 🌳 About Me
 
-- 🎓 Computer Engineering student at **MMCOE, Pune** (SPPU), class of 2027
+- 🎓 Computer Engineering student at **MMCOE, Pune**, class of 2027
 - ☕ I love backend development in **Java**, and build projects around it!
 - 💻 Running a side venture **RajInfotech**, a refurbished laptops venture.
 - 🌐 Portfolio: [add your link here]
