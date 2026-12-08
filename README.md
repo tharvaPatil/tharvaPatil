@@ -10,7 +10,11 @@
   <img src="https://img.shields.io/badge/Open%20to-Internships-4caf50?style=for-the-badge" />
 </p>
 
+<br>
+
 ---
+
+<br>
 
 ## 🌳 About Me
 
@@ -18,6 +22,8 @@
 - ☕ I love backend development in **Java**, and build projects around it!
 - 💻 Running a side venture **RajInfotech**, a refurbished laptops venture.
 - 🌐 Portfolio: [add your link here]
+
+<br>
 
 ## 🪴 Tech Stack
 
@@ -51,13 +57,15 @@
 
 **Core CS:** DSA · OOP · DBMS · Operating Systems · Computer Networks
 
-
+<br>
 
 ## 🍃 Currently
 
 - 🌱 Learning: *(e.g., LLM apps, Spring Boot, system design)*
 - 🔭 Working on: *(your current project)*
 - 💬 Ask me about: Java, Flutter, backend basics, starting a small business
+
+<br>
 
 ## 🍂 Beyond Coding
 
@@ -77,6 +85,8 @@ When the laptop is closed, you'll find me here:
   <img src="https://img.shields.io/badge/Fitness-Running%20%26%20Cycling-4caf50?style=for-the-badge&logo=strava&logoColor=white" />
 </p>
 
+<br>
+
 ## 🌻 Let's Connect
 
 <p align="center">
@@ -84,5 +94,7 @@ When the laptop is closed, you'll find me here:
   <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/Portfolio-2e7d32?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
+
+<br>
 
 <p align="center"><i>Every mighty oak was once a seed. 🌰</i></p>
