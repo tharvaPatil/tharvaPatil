@@ -2,4 +2,4 @@
 
 <h3 align="center"><i>Hi, I'm Atharva!</i></h3>
 
-<p align="center">I'm just planting my first seeds. 🫘</p>
+<p align="center">I'm just planting my first seeds! 🫘</p>
