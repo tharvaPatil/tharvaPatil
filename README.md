@@ -15,9 +15,8 @@
 ## 🌳 About Me
 
 - 🎓 Computer Engineering student at **MMCOE, Pune** (SPPU), class of 2027
-- ☕ I love backend development in **Java**, and I build mobile apps with **Flutter**
-- 🤖 Exploring **Machine Learning** and **LLMs**
-- 💻 Co-founder of **RajInfotech**, a refurbished laptops venture
+- ☕ I love backend development in **Java**, and build projects around it!
+- 💻 Running a side venture **RajInfotech**, a refurbished laptops venture.
 - 🌐 Portfolio: [add your link here]
 
 ## 🪴 Tech Stack
