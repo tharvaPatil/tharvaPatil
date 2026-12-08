@@ -69,21 +69,12 @@
 
 ## 🍂 Beyond Coding
 
-When the laptop is closed, you'll find me here:
+When the IDE is closed, you'll find me here:
 
-- 👑 **Clash Royale** – always chasing one more trophy push
-- 🏎️ **Need for Speed Heat** – night races, drifts and police chases
-- 🚗 **Car nerd** – I love going deep on engines, models and how cars work
-- 🎧 **Travis Scott** on repeat while I build or ride
-- 🍳 **Cooking** – experimenting in the kitchen is my favourite way to unwind
-- 🏃 **Running** and 🚴 **Cycling** – early mornings, open roads, fresh air
+- 🏎️ **Gaming** – Have a different world inside **Need for Speed Heat** doing night races, drifts and police chases!
+- 🍳 **Cooking** – Love to make food and experiment a bit in the kitchen...
+- 🏃 **Running** and 🚴 **Cycling** – Morning runs makes me feel alive! and Cycling helps me to explore the world at my pace.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Game-Clash%20Royale-1e88e5?style=for-the-badge&logo=gamepad&logoColor=white" />
-  <img src="https://img.shields.io/badge/Game-NFS%20Heat-e53935?style=for-the-badge&logo=gamepad&logoColor=white" />
-  <img src="https://img.shields.io/badge/Music-Travis%20Scott-6d4c41?style=for-the-badge&logo=spotify&logoColor=white" />
-  <img src="https://img.shields.io/badge/Fitness-Running%20%26%20Cycling-4caf50?style=for-the-badge&logo=strava&logoColor=white" />
-</p>
 
 <br>
 
