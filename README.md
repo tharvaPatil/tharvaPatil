@@ -18,10 +18,10 @@
 
 ## 🌳 About Me
 
-- 🎓 Computer Engineering student at **MMCOE, Pune**, class of 2027
-- ☕ I love backend development in **Java**, and build projects around it!
-- 💻 Running a side venture **RajInfotech**, a refurbished laptops venture.
-- 🌐 Portfolio:  <a href="https://www.linkedin.com/in/atharvapatil31"></a>
+- 🎓 Computer Engineering student at **MMCOE, Pune** | Class of 2027
+- ☕ Passionate about **Java Backend Development** and building real-world projects.
+- 💻 Running **RajInfotech**, a side venture focused on refurbished laptops.
+- 🌐 **Portfolio:** [atharvapatil31.vercel.app](https://atharvapatil31.vercel.app/)
 
 <br>
 
