@@ -72,6 +72,17 @@
 
 <br>
 
+## 🌲 My Contribution Forest
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
+    <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph" width="100%">
+  </picture>
+</p>
+
+<br>
+
 ## 🍂 Beyond Coding
 
 When the IDE is closed, you'll find me here:
