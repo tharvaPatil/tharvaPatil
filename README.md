@@ -21,7 +21,6 @@
 - Computer Engineering student at **MMCOE, Pune** | Class of 2027
 - Passionate about **Java Backend Development** and building real-world projects.
 - Running **RajInfotech**, a side venture focused on refurbished laptops.
-- **Portfolio:** [atharvapatil31.vercel.app](https://atharvapatil31.vercel.app/)
 
 <br>
 
